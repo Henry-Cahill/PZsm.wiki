@@ -14,7 +14,7 @@
 <p> Secondly, we want a folder that can hold the Project Zomboid Server Manager and its additional (PZserver & SteamCMD) configuration folders.
 <img width="1280" alt="2024-09-10 14_32_19-PZServerManager" src="https://github.com/user-attachments/assets/b236ecec-8241-4c86-a80c-54fc31b36053">
 
-## (4)
+## Extracting Files (4)
 <p> To extract the application in its new home directory within the folder we created (PZServerManager). That will allow us to continue the configuration by adding more infrastructure directories.
 <img width="1280" alt="2024-09-10 14_36_47-PZServerManager" src="https://github.com/user-attachments/assets/aae69f1c-6707-4356-ba85-c7b4301a6362">
 
