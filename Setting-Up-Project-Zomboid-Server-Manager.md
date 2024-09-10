@@ -30,7 +30,7 @@
 <p> We won't download the SteamCMD and Project Zomboid server files. The development team decided that it is more user-friendly to download those files for you. Before we can do that, we need to navigate to the "PZsm.exe" and start the application. The picture displayed for Step Seven is a warning window that Microsoft needs to ignore. As the development team, we need the proper licensing built into our application so that Windows Defender can cross-examine our application. </p>
 <img width="1280" alt="2024-09-10 14_44_50-" src="https://github.com/user-attachments/assets/53f7c924-5558-43e9-b9cc-bd13744751b2">
 
-## (8)
+## First Start (8)
 <p> This is our application's look or display when unconfigured for server operation. Before moving forward, we need to navigate to the "PZsm Setting" navigation tab, where we can modify the Languages that are fleshed out more in step Nine. Where navigation is effective since we can read the labels.</p>
 <img width="1280" alt="2024-09-10 14_47_47-Project Zomboid Server Manager  (41 78 16 Build)" src="https://github.com/user-attachments/assets/c2154fbe-addb-41b6-9b68-5344ae1172fa">
 
