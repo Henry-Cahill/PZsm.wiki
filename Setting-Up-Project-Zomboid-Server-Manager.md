@@ -27,14 +27,15 @@
 <img width="1280" alt="2024-09-10 14_44_20-PZServerManager" src="https://github.com/user-attachments/assets/30741ee7-60a7-48ef-b9d1-fc8bb46401a0">
 
 <p>Step 7:</p>
-<p> We won't download the SteamCMD and Project Zomboid server files. The development team decided that it is more user-friendly to download those files for you. Before we can do that, we need to navigate to the "PZsm.exe" and start the application. The picture displayed for Step Seven is a warning window that Microsoft needs to ignore. We just wanted to let you know that, as the development team, we don't have the proper licensing built into our application where the Windows Defender can cross-examine our application. </p>
+<p> We won't download the SteamCMD and Project Zomboid server files. The development team decided that it is more user-friendly to download those files for you. Before we can do that, we need to navigate to the "PZsm.exe" and start the application. The picture displayed for Step Seven is a warning window that Microsoft needs to ignore. We just wanted to let you know that, as the development team, we need the proper licensing built into our application where the Windows Defender can cross-examine our application. </p>
 <img width="1280" alt="2024-09-10 14_44_50-" src="https://github.com/user-attachments/assets/53f7c924-5558-43e9-b9cc-bd13744751b2">
 
 <p>Step 8:</p>
-<p>  </p>
+<p> This is our application's look or display when unconfigured for server operation. Before moving forward, we need to navigate to the "PZsm Setting" navigation tab, where we can modify the Languages that are fleshed out more in step Nine. Where navigation is effective since we can read the labels.</p>
 <img width="1280" alt="2024-09-10 14_47_47-Project Zomboid Server Manager  (41 78 16 Build)" src="https://github.com/user-attachments/assets/c2154fbe-addb-41b6-9b68-5344ae1172fa">
 
 <p>Step 9:</p>
+<p> Within the drop-down window that will automatically update once configured. We have the options as of version 2.4.4 for the following languages: RU is for Russian, EN is for English, and ES is for Spanish. Some search boxes throughout the application are locked as Russian labels; use software application knowledge-common sense or a Russian translation application when encountering a word not translating to English or Spanish. </p>
 <img width="1280" alt="2024-09-10 14_50_20-Project Zomboid Server Manager  (41 78 16 Build)" src="https://github.com/user-attachments/assets/296d2660-03ee-4caf-a87a-4eeb0294352d">
 
 <p>Step 10:</p>
