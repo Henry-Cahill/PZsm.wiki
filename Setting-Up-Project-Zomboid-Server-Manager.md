@@ -1,2 +1,55 @@
 <p>Welcome to the Step by step Guide to Setting up Project Zomboid Server Manager</p>
 
+<p>Step 1:</p>
+<img width="1280" alt="2024-09-10 14_19_00-" src="https://github.com/user-attachments/assets/77e2c27a-b273-4b2c-856a-04a71374fb71">
+
+<p>Step 2:</p>
+<img width="1280" alt="2024-09-10 14_24_35-Save As" src="https://github.com/user-attachments/assets/dc15b056-20ee-4d86-a76d-87a232668c8b">
+
+<p>Step 3:</p>
+<img width="1280" alt="2024-09-10 14_32_19-PZServerManager" src="https://github.com/user-attachments/assets/b236ecec-8241-4c86-a80c-54fc31b36053">
+
+<p>Step 4:</p>
+<img width="1280" alt="2024-09-10 14_36_47-PZServerManager" src="https://github.com/user-attachments/assets/aae69f1c-6707-4356-ba85-c7b4301a6362">
+
+<p>Step 5:</p>
+<img width="1280" alt="2024-09-10 14_39_01-PZServerManager" src="https://github.com/user-attachments/assets/e36d2d86-ea59-4561-a4a1-976f06232219">
+
+<p>Step 6:</p>
+<img width="1280" alt="2024-09-10 14_44_20-PZServerManager" src="https://github.com/user-attachments/assets/30741ee7-60a7-48ef-b9d1-fc8bb46401a0">
+
+<p>Step 7:</p>
+<img width="1280" alt="2024-09-10 14_44_50-" src="https://github.com/user-attachments/assets/53f7c924-5558-43e9-b9cc-bd13744751b2">
+
+<p>Step 8:</p>
+<img width="1280" alt="2024-09-10 14_47_47-Project Zomboid Server Manager  (41 78 16 Build)" src="https://github.com/user-attachments/assets/c2154fbe-addb-41b6-9b68-5344ae1172fa">
+
+<p>Step 9:</p>
+<img width="1280" alt="2024-09-10 14_50_20-Project Zomboid Server Manager  (41 78 16 Build)" src="https://github.com/user-attachments/assets/296d2660-03ee-4caf-a87a-4eeb0294352d">
+
+<p>Step 10:</p>
+<img width="1033" alt="2024-09-10 14_54_03-PZservermanager" src="https://github.com/user-attachments/assets/cd08a74f-f029-49c1-a4c4-491f9556fd39">
+
+<p>Step 11:</p>
+<img width="583" alt="2024-09-10 14_55_21-Tauri App" src="https://github.com/user-attachments/assets/1451b227-4d9b-4a46-84fa-4766ba97bd22">
+
+<p>Step 12:</p>
+<img width="1228" alt="2024-09-10 14_56_24-PZservermanager" src="https://github.com/user-attachments/assets/3811f188-f27e-4769-b8dc-f4aecb59632c">
+
+<p>Step 13:</p>
+<img width="584" alt="2024-09-10 14_57_26-Tauri App" src="https://github.com/user-attachments/assets/19029f84-29fb-43a3-bc97-7f373c14e824">
+
+<p>Step 14:</p>
+<img width="1031" alt="2024-09-10 14_58_19-PZservermanager" src="https://github.com/user-attachments/assets/e39e7ca9-df08-4f96-8e62-f2b6e485af1f">
+
+<p>Step 15:</p>
+<img width="584" alt="2024-09-10 14_59_31-Tauri App" src="https://github.com/user-attachments/assets/bf47bfe4-421a-4fa4-a065-6e41a6f23bca">
+
+<p>Step 16:</p>
+<img width="584" alt="2024-09-10 15_00_56-Tauri App" src="https://github.com/user-attachments/assets/dbc07718-8ae2-482c-98c3-103ab4337cbd">
+
+<p>Step 17:</p>
+<img width="1246" alt="2024-09-10 15_01_53-" src="https://github.com/user-attachments/assets/49a996fc-65e3-44ec-a299-140e42e90fd4">
+
+<p>Step 18:</p>
+<img width="583" alt="2024-09-10 15_03_47-Tauri App" src="https://github.com/user-attachments/assets/e0bf8113-73bc-423d-bd2a-27ab5a9247a1">
