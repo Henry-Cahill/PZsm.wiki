@@ -1,14 +1,14 @@
  Welcome to the Step-by-step Guide to Setting up Project Zomboid Server Manager
 
-## Step 1 (Reference)
+## Reference (1)
 <p> Please reference the first Knowledgebase [article](https://github.com/Henry-Cahill/PZsm/wiki/How-to-Download-PZsm), where you can get step-by-step guidance on where to download the most recent PZSM software.</p>
 <img width="1280" alt="2024-09-10 14_19_00-" src="https://github.com/user-attachments/assets/77e2c27a-b273-4b2c-856a-04a71374fb71">
 
-## Step 2 (Naming Zip)
+## Naming Zip (2)
 <p> Leave the file naming "PZservermanager.zip" the same. That name doesn't conflict with any steps to set up the application for usage.</p>
 <img width="1280" alt="2024-09-10 14_24_35-Save As" src="https://github.com/user-attachments/assets/dc15b056-20ee-4d86-a76d-87a232668c8b">
 
-## Step 3 (Creating other folders)
+## Creating other folders (3)
 <p> We are wanting to create two folders within this step:</p>
 <p> First, we want a folder to hold the ZIP folder we acquired.</p>
 <p> Secondly, we want a folder that can hold the Project Zomboid Server Manager and its additional (PZserver & SteamCMD) configuration folders.
@@ -22,12 +22,12 @@
 <p> Moving the ZIP file within the Installer folder to help with directory cleanliness.</p>
 <img width="1280" alt="2024-09-10 14_39_01-PZServerManager" src="https://github.com/user-attachments/assets/e36d2d86-ea59-4561-a4a1-976f06232219">
 
-## <p>Step 6:</p>
+## Step 6 ()
 <p> Want folders that can hold the additional files to run the server and its additional (PZserver & SteamCMD) configuration folders. The PZserver folder will hold the actual Project Zomboid server files and directory. The SteamCMD directory or folder will hold the application that interphases with Steam's Development Servers, holding the files for countless other servers. However, server specifications other than the Zomboid server are ignored by our application, and we call for a Validated copy of the server to be downloaded. </p>
 <img width="1280" alt="2024-09-10 14_44_20-PZServerManager" src="https://github.com/user-attachments/assets/30741ee7-60a7-48ef-b9d1-fc8bb46401a0">
 
-## <p>Step 7:</p>
-<p> We won't download the SteamCMD and Project Zomboid server files. The development team decided that it is more user-friendly to download those files for you. Before we can do that, we need to navigate to the "PZsm.exe" and start the application. The picture displayed for Step Seven is a warning window that Microsoft needs to ignore. We just wanted to let you know that, as the development team, we need the proper licensing built into our application where the Windows Defender can cross-examine our application. </p>
+## Step 7 ()
+<p> We won't download the SteamCMD and Project Zomboid server files. The development team decided that it is more user-friendly to download those files for you. Before we can do that, we need to navigate to the "PZsm.exe" and start the application. The picture displayed for Step Seven is a warning window that Microsoft needs to ignore. We just wanted to let you know that, as the development team, we need the proper licensing built into our application so that Windows Defender can cross-examine our application. </p>
 <img width="1280" alt="2024-09-10 14_44_50-" src="https://github.com/user-attachments/assets/53f7c924-5558-43e9-b9cc-bd13744751b2">
 
 ## <p>Step 8:</p>
