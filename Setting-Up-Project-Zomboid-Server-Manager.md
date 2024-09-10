@@ -1,75 +1,75 @@
-<p>Welcome to the Step by step Guide to Setting up Project Zomboid Server Manager</p>
+# <p>Welcome to the Step by step Guide to Setting up Project Zomboid Server Manager</p>
 
-<p>Step 1:</p>
+## <p>Step 1:</p>
 <p> Please reference the first Knowledgebase [article](https://github.com/Henry-Cahill/PZsm/wiki/How-to-Download-PZsm), where you can get step-by-step guidance on where to download the most recent PZSM software.</p>
 <img width="1280" alt="2024-09-10 14_19_00-" src="https://github.com/user-attachments/assets/77e2c27a-b273-4b2c-856a-04a71374fb71">
 
-<p>Step 2:</p>
+## <p>Step 2:</p>
 <p> Leave the file naming "PZservermanager.zip" the same. That name doesn't conflict with any steps to set up the application for usage.</p>
 <img width="1280" alt="2024-09-10 14_24_35-Save As" src="https://github.com/user-attachments/assets/dc15b056-20ee-4d86-a76d-87a232668c8b">
 
-<p>Step 3:</p>
+## <p>Step 3:</p>
 <p> We are wanting to create two folders within this step:</p>
 <p> First we want a folder to hold the ZIP folder we acquired.</p>
 <p> Secondly, we want a folder that can hold the Project Zomboid Server Manager and its additional (PZserver & SteamCMD) configuration folders.
 <img width="1280" alt="2024-09-10 14_32_19-PZServerManager" src="https://github.com/user-attachments/assets/b236ecec-8241-4c86-a80c-54fc31b36053">
 
-<p>Step 4:</p>
+## <p>Step 4:</p>
 <p> To extract the application in its new home directory within the folder we created (PZServerManager). That will allow us to continue the configuration by adding more infrastructure directories.
 <img width="1280" alt="2024-09-10 14_36_47-PZServerManager" src="https://github.com/user-attachments/assets/aae69f1c-6707-4356-ba85-c7b4301a6362">
 
-<p>Step 5:</p>
+## <p>Step 5:</p>
 <p> Moving the ZIP file within the Installer folder to help with directory cleanliness.</p>
 <img width="1280" alt="2024-09-10 14_39_01-PZServerManager" src="https://github.com/user-attachments/assets/e36d2d86-ea59-4561-a4a1-976f06232219">
 
-<p>Step 6:</p>
+## <p>Step 6:</p>
 <p> Want folders that can hold the additional files to run the server and its additional (PZserver & SteamCMD) configuration folders. The PZserver folder will hold the actual Project Zomboid server files and directory. The SteamCMD directory or folder will hold the application that interphases with Steam's Development Servers, holding the files for countless other servers. However, server specifications other than the Zomboid server are ignored by our application, and we call for a Validated copy of the server to be downloaded. </p>
 <img width="1280" alt="2024-09-10 14_44_20-PZServerManager" src="https://github.com/user-attachments/assets/30741ee7-60a7-48ef-b9d1-fc8bb46401a0">
 
-<p>Step 7:</p>
+## <p>Step 7:</p>
 <p> We won't download the SteamCMD and Project Zomboid server files. The development team decided that it is more user-friendly to download those files for you. Before we can do that, we need to navigate to the "PZsm.exe" and start the application. The picture displayed for Step Seven is a warning window that Microsoft needs to ignore. We just wanted to let you know that, as the development team, we need the proper licensing built into our application where the Windows Defender can cross-examine our application. </p>
 <img width="1280" alt="2024-09-10 14_44_50-" src="https://github.com/user-attachments/assets/53f7c924-5558-43e9-b9cc-bd13744751b2">
 
-<p>Step 8:</p>
+## <p>Step 8:</p>
 <p> This is our application's look or display when unconfigured for server operation. Before moving forward, we need to navigate to the "PZsm Setting" navigation tab, where we can modify the Languages that are fleshed out more in step Nine. Where navigation is effective since we can read the labels.</p>
 <img width="1280" alt="2024-09-10 14_47_47-Project Zomboid Server Manager  (41 78 16 Build)" src="https://github.com/user-attachments/assets/c2154fbe-addb-41b6-9b68-5344ae1172fa">
 
-<p>Step 9:</p>
+## <p>Step 9:</p>
 <p> Within the drop-down window that will automatically update once configured. We have the options as of version 2.4.4 for the following languages: RU is for Russian, EN is for English, and ES is for Spanish. Some search boxes throughout the application are locked as Russian labels; use software application knowledge-common sense or a Russian translation application when encountering a word not translating to English or Spanish. </p>
 <img width="1280" alt="2024-09-10 14_50_20-Project Zomboid Server Manager  (41 78 16 Build)" src="https://github.com/user-attachments/assets/296d2660-03ee-4caf-a87a-4eeb0294352d">
 
-<p>Step 10:</p>
+## <p>Step 10:</p>
 <p> We are telling the application where we want the SteamCMD files and folders installed. </p>
 <img width="1033" alt="2024-09-10 14_54_03-PZservermanager" src="https://github.com/user-attachments/assets/cd08a74f-f029-49c1-a4c4-491f9556fd39">
 
-<p>Step 11:</p>
+## <p>Step 11:</p>
 <p> Having a directory specified, our application will install Steam CMD in that location specified. We recommend the server be stored in a folder labeled "SteamCMD," which will help our application understand if the integrity of SteamCMD is there to proceed to other operations performed by our application. </p>
 <img width="583" alt="2024-09-10 14_55_21-Tauri App" src="https://github.com/user-attachments/assets/1451b227-4d9b-4a46-84fa-4766ba97bd22">
 
-<p>Step 12:</p>
+## <p>Step 12:</p>
 <p> This is an example of the console application text that can be compared with your own installation to understand there is a healthy install of the folders and files. </p>
 <img width="1228" alt="2024-09-10 14_56_24-PZservermanager" src="https://github.com/user-attachments/assets/3811f188-f27e-4769-b8dc-f4aecb59632c">
 
-<p>Step 13:</p>
+## <p>Step 13:</p>
 <p> After a successful install, you'll see a label next to SteamCMD in green bold with text reading "installed."</p>
 <img width="584" alt="2024-09-10 14_57_26-Tauri App" src="https://github.com/user-attachments/assets/19029f84-29fb-43a3-bc97-7f373c14e824">
 
-<p>Step 14:</p>
+## <p>Step 14:</p>
 <p> Similar to Step ten, we need to choose where Project Zomboid SteamCMD server files and folders to be installed. </p>
 <img width="1031" alt="2024-09-10 14_58_19-PZservermanager" src="https://github.com/user-attachments/assets/e39e7ca9-df08-4f96-8e62-f2b6e485af1f">
 
-<p>Step 15:</p>
+## <p>Step 15:</p>
 <p> Identical to the workflow of step eleven.</p>
 <img width="584" alt="2024-09-10 14_59_31-Tauri App" src="https://github.com/user-attachments/assets/bf47bfe4-421a-4fa4-a065-6e41a6f23bca">
 
-<p>Step 16:</p>
+## <p>Step 16:</p>
 <p> Another helpful comparable picture to ensure your install is operating correctly and healthy.</p>
 <img width="584" alt="2024-09-10 15_00_56-Tauri App" src="https://github.com/user-attachments/assets/dbc07718-8ae2-482c-98c3-103ab4337cbd">
 
-<p>Step 17:</p>
+## <p>Step 17:</p>
 <p> Step six-teen continued.</p>
 <img width="1246" alt="2024-09-10 15_01_53-" src="https://github.com/user-attachments/assets/49a996fc-65e3-44ec-a299-140e42e90fd4">
 
-<p>Step 18:</p>
+## <p>Step 18:</p>
 <p> Congratulations we are ready to select the "Start server" button!</p>
 <img width="583" alt="2024-09-10 15_03_47-Tauri App" src="https://github.com/user-attachments/assets/e0bf8113-73bc-423d-bd2a-27ab5a9247a1">
