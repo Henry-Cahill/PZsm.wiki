@@ -54,22 +54,22 @@
 <p> After a successful install, you'll see a label next to SteamCMD in green bold with text reading "installed."</p>
 <img width="584" alt="2024-09-10 14_57_26-Tauri App" src="https://github.com/user-attachments/assets/19029f84-29fb-43a3-bc97-7f373c14e824">
 
-## (14)
+## PZserver Directory (14)
 <p> Similar to Step ten, we need to choose where Project Zomboid SteamCMD server files and folders to be installed. </p>
 <img width="1031" alt="2024-09-10 14_58_19-PZservermanager" src="https://github.com/user-attachments/assets/e39e7ca9-df08-4f96-8e62-f2b6e485af1f">
 
-## (15)
+## Install PZserver (15)
 <p> Identical to the workflow of step eleven.</p>
 <img width="584" alt="2024-09-10 14_59_31-Tauri App" src="https://github.com/user-attachments/assets/bf47bfe4-421a-4fa4-a065-6e41a6f23bca">
 
-## (16)
-<p> Another helpful comparable picture to ensure your install is operating correctly and healthy.</p>
+## Example PZserver Install (16)
+<p> Another helpful comparable picture to ensure your installation is operating correctly and healthy.</p>
 <img width="584" alt="2024-09-10 15_00_56-Tauri App" src="https://github.com/user-attachments/assets/dbc07718-8ae2-482c-98c3-103ab4337cbd">
 
-## (17)
+## Helpful Example PZserver (17)
 <p> Step six-teen continued.</p>
 <img width="1246" alt="2024-09-10 15_01_53-" src="https://github.com/user-attachments/assets/49a996fc-65e3-44ec-a299-140e42e90fd4">
 
-## (18)
+## Completion Configuration (18)
 <p> Congratulations we are ready to select the "Start server" button!</p>
 <img width="583" alt="2024-09-10 15_03_47-Tauri App" src="https://github.com/user-attachments/assets/e0bf8113-73bc-423d-bd2a-27ab5a9247a1">
