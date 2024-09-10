@@ -1,6 +1,7 @@
 <p>Welcome to the Step by step Guide to Setting up Project Zomboid Server Manager</p>
 
 <p>Step 1:</p>
+<p> Please reference the first Knowledgebase [article](https://github.com/Henry-Cahill/PZsm/wiki/How-to-Download-PZsm) (https://github.com/Henry-Cahill/PZsm/wiki/How-to-Download-PZsm) 
 <img width="1280" alt="2024-09-10 14_19_00-" src="https://github.com/user-attachments/assets/77e2c27a-b273-4b2c-856a-04a71374fb71">
 
 <p>Step 2:</p>
