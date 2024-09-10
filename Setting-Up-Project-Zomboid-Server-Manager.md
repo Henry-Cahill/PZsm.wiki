@@ -34,7 +34,7 @@
 <p> This is our application's look or display when unconfigured for server operation. Before moving forward, we need to navigate to the "PZsm Setting" navigation tab, where we can modify the Languages that are fleshed out more in step Nine. Where navigation is effective since we can read the labels.</p>
 <img width="1280" alt="2024-09-10 14_47_47-Project Zomboid Server Manager  (41 78 16 Build)" src="https://github.com/user-attachments/assets/c2154fbe-addb-41b6-9b68-5344ae1172fa">
 
-## (9)
+## Language Setting (9)
 <p> Within the drop-down window that will automatically update once configured. We have the options as of version 2.4.4 for the following languages: RU is for Russian, EN is for English, and ES is for Spanish. Some search boxes throughout the application are locked as Russian labels; use software application knowledge-common sense or a Russian translation application when encountering a word not translating to English or Spanish. </p>
 <img width="1280" alt="2024-09-10 14_50_20-Project Zomboid Server Manager  (41 78 16 Build)" src="https://github.com/user-attachments/assets/296d2660-03ee-4caf-a87a-4eeb0294352d">
 
