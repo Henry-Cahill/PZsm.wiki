@@ -22,7 +22,7 @@
 <p> Moving the ZIP file within the Installer folder to help with directory cleanliness.</p>
 <img width="1280" alt="2024-09-10 14_39_01-PZServerManager" src="https://github.com/user-attachments/assets/e36d2d86-ea59-4561-a4a1-976f06232219">
 
-## (6)
+## Infrastructure Folders (6)
 <p> Want folders that can hold the additional files to run the server and its additional (PZserver & SteamCMD) configuration folders. The PZserver folder will hold the actual Project Zomboid server files and directory. The SteamCMD directory or folder will hold the application that interphases with Steam's Development Servers, holding the files for countless other servers. However, server specifications other than the Zomboid server are ignored by our application, and we call for a Validated copy of the server to be downloaded. </p>
 <img width="1280" alt="2024-09-10 14_44_20-PZServerManager" src="https://github.com/user-attachments/assets/30741ee7-60a7-48ef-b9d1-fc8bb46401a0">
 
