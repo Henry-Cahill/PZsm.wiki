@@ -59,7 +59,7 @@
 <img width="1031" alt="2024-09-10 14_58_19-PZservermanager" src="https://github.com/user-attachments/assets/e39e7ca9-df08-4f96-8e62-f2b6e485af1f">
 
 <p>Step 15:</p>
-<p> Identical to the workflow of step eleven.</n>
+<p> Identical to the workflow of step eleven.</p>
 <img width="584" alt="2024-09-10 14_59_31-Tauri App" src="https://github.com/user-attachments/assets/bf47bfe4-421a-4fa4-a065-6e41a6f23bca">
 
 <p>Step 16:</p>
