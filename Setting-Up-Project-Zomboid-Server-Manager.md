@@ -26,7 +26,7 @@
 <p> Want folders that can hold the additional files to run the server and its additional (PZserver & SteamCMD) configuration folders. The PZserver folder will hold the actual Project Zomboid server files and directory. The SteamCMD directory or folder will hold the application that interphases with Steam's Development Servers, holding the files for countless other servers. However, server specifications other than the Zomboid server are ignored by our application, and we call for a Validated copy of the server to be downloaded. </p>
 <img width="1280" alt="2024-09-10 14_44_20-PZServerManager" src="https://github.com/user-attachments/assets/30741ee7-60a7-48ef-b9d1-fc8bb46401a0">
 
-## (7)
+## Windows Protected (7)
 <p> We won't download the SteamCMD and Project Zomboid server files. The development team decided that it is more user-friendly to download those files for you. Before we can do that, we need to navigate to the "PZsm.exe" and start the application. The picture displayed for Step Seven is a warning window that Microsoft needs to ignore. As the development team, we need the proper licensing built into our application so that Windows Defender can cross-examine our application. </p>
 <img width="1280" alt="2024-09-10 14_44_50-" src="https://github.com/user-attachments/assets/53f7c924-5558-43e9-b9cc-bd13744751b2">
 
