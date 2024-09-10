@@ -42,15 +42,15 @@
 <p> We are telling the application where we want the SteamCMD files and folders installed. </p>
 <img width="1033" alt="2024-09-10 14_54_03-PZservermanager" src="https://github.com/user-attachments/assets/cd08a74f-f029-49c1-a4c4-491f9556fd39">
 
-## (11)
+## Install SteamCMD (11)
 <p> Having a directory specified, our application will install Steam CMD in that location specified. We recommend the server be stored in a folder labeled "SteamCMD," which will help our application understand if the integrity of SteamCMD is there to proceed to other operations performed by our application. </p>
 <img width="583" alt="2024-09-10 14_55_21-Tauri App" src="https://github.com/user-attachments/assets/1451b227-4d9b-4a46-84fa-4766ba97bd22">
 
-## (12)
+## Example SteamCMD Install (12)
 <p> This is an example of the console application text that can be compared with your own installation to understand there is a healthy install of the folders and files. </p>
 <img width="1228" alt="2024-09-10 14_56_24-PZservermanager" src="https://github.com/user-attachments/assets/3811f188-f27e-4769-b8dc-f4aecb59632c">
 
-## (13)
+## Successful Install SteamCMD (13)
 <p> After a successful install, you'll see a label next to SteamCMD in green bold with text reading "installed."</p>
 <img width="584" alt="2024-09-10 14_57_26-Tauri App" src="https://github.com/user-attachments/assets/19029f84-29fb-43a3-bc97-7f373c14e824">
 
