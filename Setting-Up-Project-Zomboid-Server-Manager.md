@@ -1,4 +1,4 @@
-# Welcome to the Step-by-step Guide to Setting up Project Zomboid Server Manager
+ Welcome to the Step-by-step Guide to Setting up Project Zomboid Server Manager
 
 ## Step 1 (Reference)
 <p> Please reference the first Knowledgebase [article](https://github.com/Henry-Cahill/PZsm/wiki/How-to-Download-PZsm), where you can get step-by-step guidance on where to download the most recent PZSM software.</p>
@@ -8,17 +8,17 @@
 <p> Leave the file naming "PZservermanager.zip" the same. That name doesn't conflict with any steps to set up the application for usage.</p>
 <img width="1280" alt="2024-09-10 14_24_35-Save As" src="https://github.com/user-attachments/assets/dc15b056-20ee-4d86-a76d-87a232668c8b">
 
-## Step 3
+## Step 3 (Creating other folders)
 <p> We are wanting to create two folders within this step:</p>
-<p> First we want a folder to hold the ZIP folder we acquired.</p>
+<p> First, we want a folder to hold the ZIP folder we acquired.</p>
 <p> Secondly, we want a folder that can hold the Project Zomboid Server Manager and its additional (PZserver & SteamCMD) configuration folders.
 <img width="1280" alt="2024-09-10 14_32_19-PZServerManager" src="https://github.com/user-attachments/assets/b236ecec-8241-4c86-a80c-54fc31b36053">
 
-## <p>Step 4:</p>
+## Step 4 ()
 <p> To extract the application in its new home directory within the folder we created (PZServerManager). That will allow us to continue the configuration by adding more infrastructure directories.
 <img width="1280" alt="2024-09-10 14_36_47-PZServerManager" src="https://github.com/user-attachments/assets/aae69f1c-6707-4356-ba85-c7b4301a6362">
 
-## <p>Step 5:</p>
+## Step 5 ()
 <p> Moving the ZIP file within the Installer folder to help with directory cleanliness.</p>
 <img width="1280" alt="2024-09-10 14_39_01-PZServerManager" src="https://github.com/user-attachments/assets/e36d2d86-ea59-4561-a4a1-976f06232219">
 
