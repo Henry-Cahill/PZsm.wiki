@@ -38,7 +38,7 @@
 <p> Within the drop-down window that will automatically update once configured. We have the options as of version 2.4.4 for the following languages: RU is for Russian, EN is for English, and ES is for Spanish. Some search boxes throughout the application are locked as Russian labels; use software application knowledge-common sense or a Russian translation application when encountering a word not translating to English or Spanish. </p>
 <img width="1280" alt="2024-09-10 14_50_20-Project Zomboid Server Manager  (41 78 16 Build)" src="https://github.com/user-attachments/assets/296d2660-03ee-4caf-a87a-4eeb0294352d">
 
-## (10)
+## SteamCMD Directory (10)
 <p> We are telling the application where we want the SteamCMD files and folders installed. </p>
 <img width="1033" alt="2024-09-10 14_54_03-PZservermanager" src="https://github.com/user-attachments/assets/cd08a74f-f029-49c1-a4c4-491f9556fd39">
 
