@@ -18,8 +18,8 @@
 <p> To extract the application in its new home directory within the folder we created (PZServerManager). That will allow us to continue the configuration by adding more infrastructure directories.
 <img width="1280" alt="2024-09-10 14_36_47-PZServerManager" src="https://github.com/user-attachments/assets/aae69f1c-6707-4356-ba85-c7b4301a6362">
 
-## Move Zip (5)
-<p> Moving the ZIP file within the Installer folder to help with directory cleanliness.</p>
+## Move Zip / Delete Archive(5)
+<p> Moving the ZIP file within the Installer folder to help with directory cleanliness. After using the archived copy of SteamCMD, you can delete the archive or move it to your recycle bin.</p>
 <img width="1280" alt="2024-09-10 14_39_01-PZServerManager" src="https://github.com/user-attachments/assets/e36d2d86-ea59-4561-a4a1-976f06232219">
 
 ## Infrastructure Folders (6)
