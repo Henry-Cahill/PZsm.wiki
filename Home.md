@@ -1,5 +1,3 @@
-### Welcome to the PZsm wiki!
-
 # Articles: 
 - [Overview | Обзор](https://github.com/Henry-Cahill/PZsm/wiki/Overview-%7C-%D0%9E%D0%B1%D0%B7%D0%BE%D1%80)
 - [How to Download PZSM | Как скачать PZSM](https://github.com/henry137/PZsm/wiki/How-to-Download-PZsm)
